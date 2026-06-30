@@ -17,7 +17,7 @@ Add the external component to your ESPHome YAML:
 
 ```yaml
 external_components:
-  - source: github://valar-systems/esphome-lis2dh12
+  - source: github://Valar-Systems/esphome-lis2dh12
     components: [lis2dh12_base, lis2dh12_i2c]
 ```
 
